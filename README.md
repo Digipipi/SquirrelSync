@@ -217,7 +217,7 @@ Nothing. Squirrel Sync is free.
 
 ### Is there a warranty or guaranteed support?
 
-No. Squirrel Sync is provided as is, without warranty. It's a tool we build for ourselves and share, so we fix what we can, when we can. The full terms are in the [license agreement](EULA.md).
+No. Squirrel Sync is provided as is, without warranty. It's a tool we build for ourselves and to share, so we fix what we can, when we can. The full terms are in the [license agreement](EULA.md).
 
 ## Bugs and feedback
 
