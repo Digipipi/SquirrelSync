@@ -77,11 +77,13 @@ Pen pressure, tilt, rotation and the eraser are supported.
 |---|:---:|---|
 | macOS → Windows | ✅ | Windows Ink |
 | macOS → macOS | ✅ | Native tablet |
+| macOS → Linux | ✅ | Virtual drawing tablet |
 | Windows → Windows | ✅ | Windows Ink |
 | Windows → macOS | ✅ | Native tablet |
-| macOS or Windows → Linux | ✅ | Virtual drawing tablet |
+| Windows → Linux | ✅ | Virtual drawing tablet |
 | Linux → Windows | ✅ | Windows Ink |
-| Linux → macOS or Linux | ❔ | Built, not tested yet |
+| Linux → macOS | ✅ | Native tablet |
+| Linux → Linux | ✅ | Virtual drawing tablet |
 
 Windows limits:
 * Windows Ink must be turned on and supported by your software and your drawing tablet. (Some programs like Krita refer to this as "pointer input".)
@@ -116,9 +118,9 @@ One computer can belong to several networks at once, and each keeps its own publ
 | | Game controllers | Windows hosts need ViGEmBus. Linux hosts need Allow Controllers turned on once (asks for your password). |
 | | Live annotation drawing | |
 | | Multiple monitor hosts | Easily switch between host monitors or connect to each one separately. |
-| | Virtual displays | Dynamically creates virtual displays as needed (Manually created virtual displays can be made permanent.) |
+| | Virtual displays | [Windows & macOS only] Dynamically creates virtual displays as needed (Manually created virtual displays can be made permanent.) |
 | | Access control | Ask to view, always-allow list, optional password |
-| | System Host | Windows only. When installed and configured, allows access to admin prompts and sign-in screens. |
+| | System Host | [Windows only] When installed and configured, allows access to admin prompts and sign-in screens. |
 | **Voice chat** | Voice chat room | One per network |
 | | Echo cancellation | Includes remote audio |
 | | Noise suppression | Includes neural voice isolation |
@@ -143,7 +145,7 @@ One computer can belong to several networks at once, and each keeps its own publ
 
 - macOS 14.2 or later, Apple silicon or Intel
 - Windows 10 or 11
-- Linux, 64-bit Intel/AMD or Arm, from about 2022 on: glibc 2.35 or later (Ubuntu 22.04, Debian 12, Fedora 36, Linux Mint 21 or later, or a current Arch), with an X11 or Wayland desktop. Sharing a Wayland desktop's screen needs PipeWire and the desktop's portal, which KDE Plasma and GNOME have.
+- Linux, 64-bit Intel/AMD, from about 2022 on: glibc 2.35 or later (Ubuntu 22.04, Debian 12, Fedora 36, Linux Mint 21 or later, or a current Arch), with an X11 or Wayland desktop. Sharing a Wayland desktop's screen needs PipeWire and the desktop's portal, which KDE Plasma and GNOME have.
 
 Note:
 These requirements are theoretical. We only test Squirrel Sync on:
@@ -152,7 +154,6 @@ These requirements are theoretical. We only test Squirrel Sync on:
 - macOS 26 and 27, Apple silicon
 - Windows 11 25H2+
 - Kubuntu 26.04 (KDE Plasma, Wayland), Linux Mint 22.3 (Cinnamon, X11) and Fedora 45 (GNOME, Wayland), on Intel/AMD
-- Ubuntu 24.04 on Arm, in a virtual machine only
 
 Squirrel Sync is currently optimized for Nvidia video cards and AMD iGPUs on Windows and Linux. We don't have any Intel GPUs or AMD discrete graphics cards to test or develop on.
 
@@ -170,9 +171,9 @@ Windows setup offers to optionally install [ViGEmBus](https://github.com/nefariu
 
 Squirrel Sync for Linux is a single file that runs on most distributions. There's nothing to install from a package manager, Flatpak or Snap.
 
-1. Download `Squirrel-Sync-<version>-linux-x86_64` for Intel and AMD computers, or `Squirrel-Sync-<version>-linux-arm64` for 64-bit Arm.
+1. Download `Squirrel-Sync-<version>-linux-x86_64`. It runs on 64-bit Intel and AMD computers.
 2. Move it to where you want to keep it, such as a folder in your home folder. Squirrel Sync updates itself by replacing this file, so keep it there.
-3. Allow it to run: right-click it, open Properties, and turn on "Allow executing file as program" (or "Executable as Program"). In a terminal: `chmod +x Squirrel-Sync-*-linux-*`
+3. Allow it to run: right-click it, open Properties, and turn on "Allow executing file as program" (or "Executable as Program"). In a terminal: `chmod +x Squirrel-Sync-*-linux-x86_64`
 4. Double-click it. Squirrel Sync adds itself to your app menu, so you can start it from there next time.
 
 On a Wayland desktop (the default on Ubuntu, Kubuntu and Fedora), your desktop asks once before your screen can be shared or controlled. The setup offers to ask right away, so the first person to view your computer doesn't have to wait for you to answer.
@@ -185,7 +186,7 @@ On GNOME, the tray icon needs the AppIndicator extension. Ubuntu includes it, bu
 
 ## FAQ
 
-### Does Squirrel Sync have tracking?
+### Does Squirrel Sync have telemetry?
 
 No. Squirrel Sync keeps records such as IP addresses, the times your computers are online, and network speed, so it can show them to you. They stay on your computers and are never sent to us.
 
@@ -201,7 +202,7 @@ That said, if ads ever do come to Squirrel Sync, the only ads we'd want in our a
 
 ### Which Linux distributions are supported?
 
-Any 64-bit distribution from about 2022 on (glibc 2.35 or later) should work, on Intel/AMD or Arm. We test on Kubuntu, Linux Mint and Fedora. Squirrel Sync is downloaded from our Releases page and updates itself. It isn't in distribution repositories, Flatpak or Snap, because their sandboxes block screen sharing, remote control and syncing outside your home folder.
+We test on Kubuntu, Linux Mint and Fedora. Squirrel Sync is downloaded from our Releases page and updates itself.
 
 ### Do I need an account or a server?
 
@@ -217,7 +218,7 @@ Nothing. Squirrel Sync is free.
 
 ### Is there a warranty or guaranteed support?
 
-No. Squirrel Sync is provided as is, without warranty. It's a tool we build for ourselves and to share, so we fix what we can, when we can. The full terms are in the [license agreement](EULA.md).
+No. Squirrel Sync is provided as is, without warranty. It's a tool we build for ourselves and share, so we fix what we can, when we can. The full terms are in the [license agreement](EULA.md).
 
 ## Bugs and feedback
 
