@@ -12,6 +12,8 @@
 
 <p align="center">
   <a href="https://github.com/Digipipi/SquirrelSync/releases/latest"><strong>Download the latest release</strong></a>
+  · <a href="https://squirrelsync.com">squirrelsync.com</a>
+  · <a href="CHANGELOG.md">What's new</a>
 </p>
 
 <p align="center">
@@ -193,12 +195,6 @@ No. Squirrel Sync keeps records such as IP addresses, the times your computers a
 ### Does Squirrel Sync need internet access?
 
 No. It's only used to check for updates and, on Windows, to download the optional ViGEmBus and Parsec Virtual Display Drivers.
-
-### Does Squirrel Sync have ads? Will it have ads?
-
-Not at this time, though at some point a small donation button might appear in the status bar.
-
-That said, if ads ever do come to Squirrel Sync, the only ads we'd want in our apps are minimally annoying, privacy-respecting ads exclusively for indie games, artists, and authors.
 
 ### Which Linux distributions are supported?
 
