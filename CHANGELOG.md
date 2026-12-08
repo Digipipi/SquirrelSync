@@ -2,6 +2,11 @@
 
 [Download the latest release](https://squirrelsync.com/#download) | [Download older releases](https://github.com/Digipipi/SquirrelSync/releases)
 
+## 0.1.149 (2026-12-08) Testing
+
+- Remote Feature: Hosting and viewing on computers without hardware video support
+- Remote Fix: Dictation apps paste what was dictated instead of the old clipboard
+
 ## 0.1.148 (2026-12-08) Testing
 
 - Remote Fix: Connection overflow fix
