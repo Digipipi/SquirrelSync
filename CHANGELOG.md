@@ -2,6 +2,10 @@
 
 [Download the latest release](https://squirrelsync.com/#download) | [Download older releases](https://github.com/Digipipi/SquirrelSync/releases)
 
+## 0.1.148 (2026-12-08) Testing
+
+- Remote Fix: Connection overflow fix
+
 ## 0.1.147 (2026-12-08) Testing
 
 - Remote Feature: Match This Screen for new virtual displays
