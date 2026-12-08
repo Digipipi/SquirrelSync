@@ -1,7 +1,12 @@
 # Squirrel Sync changelog
 
-[Download the latest release](https://squirrelsync.com/#download).
-[Download older releases](https://github.com/Digipipi/SquirrelSync/releases)
+[Download the latest release](https://squirrelsync.com/#download) | [Download older releases](https://github.com/Digipipi/SquirrelSync/releases)
+
+## 0.1.147 (2026-12-08) Testing
+
+- Remote Feature: Match This Screen for new virtual displays
+- Remote Feature: Display scaling for virtual displays on Windows hosts
+- Remote Feature: Privacy Mode
 
 ## 0.1.146 (2026-12-07) Testing
 
