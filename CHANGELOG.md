@@ -2,6 +2,10 @@
 
 [Download the latest release](https://squirrelsync.com/#download) | [Download older releases](https://github.com/Digipipi/SquirrelSync/releases)
 
+## 0.1.153 (2026-12-13)
+
+- Remote Feature: Permissions column
+
 ## 0.1.152 (2026-12-12)
 
 - Remote Fix: Fewer short freezes on slow internet connections such as ZeroTier, where the host used to overfill the connection
