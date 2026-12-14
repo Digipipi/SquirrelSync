@@ -2,11 +2,15 @@
 
 [Download the latest release](https://squirrelsync.com/#download) | [Download older releases](https://github.com/Digipipi/SquirrelSync/releases)
 
+## 0.1.155 (2026-12-14) Testing
+
 ## 0.1.154 (2026-12-14) Testing
 
 - Remote Feature: Virtual displays on Linux hosts (GNOME 46 and later, KDE Plasma 6.8 and later)
 - Remote Feature: Pen pressure on Linux virtual displays
 - Remote Feature: A virtual display made for a viewer turns with it (portrait and landscape) on Mac and Windows hosts, keeping its windows
+- Remote Fix: On a Mac host, windows on a virtual display that turns are placed to fit it, and go back where they were when it turns back
+- Remote Fix: PyroWave picked on a connection that can't carry it (such as Wi-Fi) steps down to 60 fps, then to HEVC, instead of breaking into blocks
 
 ## 0.1.153 (2026-12-13)
 
