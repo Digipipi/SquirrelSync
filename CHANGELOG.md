@@ -2,6 +2,12 @@
 
 [Download the latest release](https://squirrelsync.com/#download) | [Download older releases](https://github.com/Digipipi/SquirrelSync/releases)
 
+## 0.1.154 (2026-12-14) Testing
+
+- Remote Feature: Virtual displays on Linux hosts (GNOME 46 and later, KDE Plasma 6.8 and later)
+- Remote Feature: Pen pressure on Linux virtual displays
+- Remote Feature: A virtual display made for a viewer turns with it (portrait and landscape) on Mac and Windows hosts, keeping its windows
+
 ## 0.1.153 (2026-12-13)
 
 - Remote Feature: Permissions column
