@@ -2,6 +2,10 @@
 
 [Download the latest release](https://squirrelsync.com/#download) | [Download older releases](https://github.com/Digipipi/SquirrelSync/releases)
 
+## 0.1.161 (2026-12-15) Testing
+
+- Remote Feature: Each file in the File Tray has a trash button at its right end that moves it to the Trash (the Recycle Bin on Windows)
+
 ## 0.1.160 (2026-12-15) Testing
 
 - Remote Feature: Click This Stream in the Acorn menu to pin the stream's statistics over the picture and drag them anywhere; turn on a graph of the last minute's FPS, Latency with Ping, and Frame Gap, with hitches while you work marked and counted
