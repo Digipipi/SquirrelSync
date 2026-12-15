@@ -2,8 +2,9 @@
 
 [Download the latest release](https://squirrelsync.com/#download) | [Download older releases](https://github.com/Digipipi/SquirrelSync/releases)
 
-## Unreleased
+## 0.1.157 (2026-12-15) Testing
 
+- Remote Feature: Files and text shared from an iPad with Share -> Squirrel Sync arrive while the share sheet is open, without opening the Squirrel Sync app on the iPad
 - Notes Fix: The caret stays with your text when an edit from another computer is merged into a card you are typing in
 - Notes Fix: Words merged from another computer while you compose text with an input method are no longer lost
 - Notes Fix: When two copies of a card's file were both changed, for example after restoring a computer from a backup, both sets of changes are now kept in the card
