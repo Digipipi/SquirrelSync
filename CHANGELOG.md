@@ -2,6 +2,12 @@
 
 [Download the latest release](https://squirrelsync.com/#download) | [Download older releases](https://github.com/Digipipi/SquirrelSync/releases)
 
+## 0.1.160 (2026-12-15) Testing
+
+- Remote Feature: Click This Stream in the Acorn menu to pin the stream's statistics over the picture and drag them anywhere; turn on a graph of the last minute's FPS, Latency with Ping, and Frame Gap, with hitches while you work marked and counted
+- Remote Fix: The File Tray lists the newest file first
+- Shares Fix: A full disk while fetching files now says there is not enough space instead of saying the other computer would not send them, and fetching waits for room
+
 ## 0.1.159 (2026-12-15) Testing
 
 ## 0.1.158 (2026-12-15) Testing
