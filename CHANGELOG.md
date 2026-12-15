@@ -2,6 +2,11 @@
 
 [Download the latest release](https://squirrelsync.com/#download) | [Download older releases](https://github.com/Digipipi/SquirrelSync/releases)
 
+## 0.1.156 (2026-12-15) Testing
+
+- Remote Feature: Show Incoming Files setting: files another device sends outside a remote session open the file tray with a notification, or show a notification only
+- Remote Feature: Text sent from someone else's device follows the Incoming Files setting (Ask, Always allow, Off) instead of being refused
+
 ## 0.1.155 (2026-12-14) Testing
 
 ## 0.1.154 (2026-12-14) Testing
