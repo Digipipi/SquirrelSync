@@ -2,6 +2,8 @@
 
 [Download the latest release](https://squirrelsync.com/#download) | [Download older releases](https://github.com/Digipipi/SquirrelSync/releases)
 
+## 0.1.159 (2026-12-15) Testing
+
 ## 0.1.158 (2026-12-15) Testing
 
 - Remote Feature: A File Tray button left of the Settings gear shows the files sent to this computer
