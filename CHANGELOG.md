@@ -2,6 +2,13 @@
 
 [Download the latest release](https://squirrelsync.com/#download) | [Download older releases](https://github.com/Digipipi/SquirrelSync/releases)
 
+## Unreleased
+
+- Notes Fix: The caret stays with your text when an edit from another computer is merged into a card you are typing in
+- Notes Fix: Words merged from another computer while you compose text with an input method are no longer lost
+- Notes Fix: When two copies of a card's file were both changed, for example after restoring a computer from a backup, both sets of changes are now kept in the card
+- Notes Fix: A new card that is posted again after a crash or a restore from a backup is posted once, with the same contents
+
 ## 0.1.156 (2026-12-15) Testing
 
 - Remote Feature: Show Incoming Files setting: files another device sends outside a remote session open the file tray with a notification, or show a notification only
