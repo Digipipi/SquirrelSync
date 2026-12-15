@@ -2,6 +2,11 @@
 
 [Download the latest release](https://squirrelsync.com/#download) | [Download older releases](https://github.com/Digipipi/SquirrelSync/releases)
 
+## 0.1.162 (2026-12-15) Testing
+
+- Remote Fix: An iPad on a USB cable whose speed Windows does not say gets PyroWave at 60 frames a second, as on a USB 2 cable, and a cable connection that drops comes back at full speed at once instead of falling back from PyroWave
+- Remote Fix: A pen left touching the computer you view is lifted after a second when your device stops sending, so that computer's mouse and keyboard keep working
+
 ## 0.1.161 (2026-12-15) Testing
 
 - Remote Feature: Each file in the File Tray has a trash button at its right end that moves it to the Trash (the Recycle Bin on Windows)
