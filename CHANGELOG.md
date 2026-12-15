@@ -2,6 +2,10 @@
 
 [Download the latest release](https://squirrelsync.com/#download) | [Download older releases](https://github.com/Digipipi/SquirrelSync/releases)
 
+## 0.1.158 (2026-12-15) Testing
+
+- Remote Feature: A File Tray button left of the Settings gear shows the files sent to this computer
+
 ## 0.1.157 (2026-12-15) Testing
 
 - Remote Feature: Files and text shared from an iPad with Share -> Squirrel Sync arrive while the share sheet is open, without opening the Squirrel Sync app on the iPad
