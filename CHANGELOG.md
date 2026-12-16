@@ -2,11 +2,11 @@
 
 [Download the latest release](https://squirrelsync.com/#download) | [Download older releases](https://github.com/Digipipi/SquirrelSync/releases)
 
-## Unreleased
+## 0.1.166 (2026-12-16) Testing
 
-- Devices Feature: iPad on a USB cable reaches your other computers without Wi-Fi
 - Shares Feature: Send to Device lists the devices in a table with their network and IP address
 - Shares Fix: A share sent with Send to Device is still offered after the other device restarts
+- Devices Feature: iPad on a USB cable reaches your other computers without Wi-Fi
 
 ## 0.1.165 (2026-12-16) Testing
 
