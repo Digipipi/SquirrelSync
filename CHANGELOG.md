@@ -2,8 +2,6 @@
 
 [Download the latest release](https://squirrelsync.com/#download) | [Download older releases](https://github.com/Digipipi/SquirrelSync/releases)
 
-## 0.1.165 (2026-12-16) Testing
-
 ## 0.1.164 (2026-12-16) Testing
 
 - Remote Feature: Advanced settings for a Windows computer's graphics card while it is viewed: Graphics card priority (Normal, High, Highest) and Full speed for PyroWave (Automatic, Always, Never). Automatic now also keeps the card at full speed at 60 FPS when another program on the card slows the pictures down
