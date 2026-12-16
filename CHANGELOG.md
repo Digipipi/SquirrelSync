@@ -2,6 +2,8 @@
 
 [Download the latest release](https://squirrelsync.com/#download) | [Download older releases](https://github.com/Digipipi/SquirrelSync/releases)
 
+## 0.1.163 (2026-12-16) Testing
+
 ## 0.1.162 (2026-12-15) Testing
 
 - Remote Fix: An iPad on a USB cable whose speed Windows does not say gets PyroWave at 60 frames a second, as on a USB 2 cable, and a cable connection that drops comes back at full speed at once instead of falling back from PyroWave
