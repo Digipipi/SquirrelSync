@@ -2,6 +2,12 @@
 
 [Download the latest release](https://squirrelsync.com/#download) | [Download older releases](https://github.com/Digipipi/SquirrelSync/releases)
 
+## 0.1.165 (2026-12-16) Testing
+
+## 0.1.164 (2026-12-16) Testing
+
+- Remote Feature: Advanced settings for a Windows computer's graphics card while it is viewed: Graphics card priority (Normal, High, Highest) and Full speed for PyroWave (Automatic, Always, Never). Automatic now also keeps the card at full speed at 60 FPS when another program on the card slows the pictures down
+
 ## 0.1.164 (2026-12-16) Testing
 
 - Remote Feature: Right-click a device in the Remote tab, including a device viewing this computer now such as an iPad, or in the Devices tab to change its permissions there: Always Allow Viewing, Always Allow Incoming Files, Administrator Access through the System Host, Keyboard and Mouse, Gamepad, Share Clipboard and Block Device
