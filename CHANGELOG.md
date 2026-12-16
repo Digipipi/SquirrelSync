@@ -2,6 +2,14 @@
 
 [Download the latest release](https://squirrelsync.com/#download) | [Download older releases](https://github.com/Digipipi/SquirrelSync/releases)
 
+## Unreleased
+
+- Devices Feature: iPad on a USB cable reaches your other computers without Wi-Fi
+- Shares Feature: Send to Device lists the devices in a table with their network and IP address
+- Shares Fix: A share sent with Send to Device is still offered after the other device restarts
+
+## 0.1.165 (2026-12-16) Testing
+
 ## 0.1.164 (2026-12-16) Testing
 
 - Remote Feature: Advanced settings for a Windows computer's graphics card while it is viewed: Graphics card priority (Normal, High, Highest) and Full speed for PyroWave (Automatic, Always, Never). Automatic now also keeps the card at full speed at 60 FPS when another program on the card slows the pictures down
