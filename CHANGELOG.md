@@ -2,6 +2,10 @@
 
 [Download the latest release](https://squirrelsync.com/#download) | [Download older releases](https://github.com/Digipipi/SquirrelSync/releases)
 
+## Unreleased
+
+- iPad Feature: A Shortcut Sidebar of an app profile's shortcuts beside the picture, a Shortcut Wheel that opens with Apple Pencil Pro's squeeze, and double tap and squeeze set per app profile with more actions, held ones too
+
 ## 0.1.167 (2026-12-17) Testing
 
 - Devices Feature: An iPad on a USB cable reaches other people's computers on a network it shares with them through the computer it is plugged into, for voice chat and shares, not only your own computers
