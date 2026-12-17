@@ -2,6 +2,16 @@
 
 [Download the latest release](https://squirrelsync.com/#download) | [Download older releases](https://github.com/Digipipi/SquirrelSync/releases)
 
+## 0.1.167 (2026-12-17) Testing
+
+- Devices Feature: An iPad on a USB cable reaches other people's computers on a network it shares with them through the computer it is plugged into, for voice chat and shares, not only your own computers
+- Devices Feature: Speed Test works with an iPad reached through the computer it is plugged into, and with an iPad on the app's own ZeroTier
+- Devices Feature: The iPad wakes a sleeping computer through another computer that is awake on its network, the one on its USB cable too
+- Chat Feature: The iPad joins a network's voice chat, with Mute, Deafen, who is talking and each person's volume, also over its own ZeroTier and its USB cable
+- Remote Feature: In the file tray on a Mac, Space shows the selected files in Quick Look and the arrow keys move between files, as in the Finder; Command-Delete moves the selected files to the Trash
+- Remote Feature: An iPad on a USB cable without Wi-Fi can view a far Windows computer's sign-in screen and administrator prompts through the computer it is plugged into
+- Files Fix: On the iPad, deleting a folder in the Files app deletes all of it even when the folder was never opened there, instead of leaving its files behind
+
 ## 0.1.166 (2026-12-16) Testing
 
 - Shares Feature: Send to Device lists the devices in a table with their network and IP address
