@@ -2,9 +2,19 @@
 
 [Download the latest release](https://squirrelsync.com/#download) | [Download older releases](https://github.com/Digipipi/SquirrelSync/releases)
 
-## Unreleased
+## 0.1.168 (2026-12-17) Testing
 
+- iPad Feature: The Shortcut Sidebar gains a lock that stops swipes and reordering (Hold rows then press at once), the Shortcut Wheel is arranged by dragging its slices on the wheel itself, opened from the wheel, the sidebar's gear and the acorn menu, and Next Curve, Switch Touch Mode and the eraser switch show their current state as their label
+- iPad Feature: App presets for 18 more drawing apps (Illustrator, Fresco, Pixelmator Pro, Corel Painter, PaintTool SAI, MediBang Paint, FireAlpaca, GIMP, Inkscape, Aseprite, ZBrush, Substance 3D Painter, Toon Boom Harmony, TVPaint, OpenToonz, Moho, Sketchbook, ArtRage), the first seven checked against their documentation, and every drawing preset's sidebar starts with Position and Pressure Smoothing sliders
+- iPad Feature: Sharp zoom: zoomed in, the host sends only that part of its screen at full sharpness
 - iPad Feature: A Shortcut Sidebar of an app profile's shortcuts beside the picture, a Shortcut Wheel that opens with Apple Pencil Pro's squeeze, and double tap and squeeze set per app profile with more actions, held ones too
+- iPad Feature: The Shortcut Sidebar's rows swipe to edit or delete and drag to reorder, with settings for its width, hints (hidden when they don't fit) and auto-hide, a floating puck to show it, slider rows for pen settings, saved pressure curves with Pressure Curve and Next Curve actions, a bigger icon picker and an Affinity Designer preset
+- iPad Fix: The viewer puts each picture on the screen about 6 ms sooner, drawing it just before the display's deadline rather than a whole refresh early
+- Remote Fix: An iPad on a fast USB cable to a Mac is no longer treated as on USB 2, so PyroWave there runs at 120 frames a second
+- iPad Fix: View with Debugging is no longer in the viewer's acorn menu, only in the device list
+- iPad Fix: The Shortcut Sidebar's Add menu works across its whole width, slider rows only swipe from their label, and Auto-Hide shows only where it works (over the picture)
+- iPad Fix: Pen Settings' Position and Pressure smoothing now change a stroke as it is drawn across their whole range; before, the most smoothing felt about the same as a little
+- iPad Fix: The Special Keys bar no longer hides with Auto-Hide while its keys are being slid sideways; Hide After counts from when they stop
 
 ## 0.1.167 (2026-12-17) Testing
 
