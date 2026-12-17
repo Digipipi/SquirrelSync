@@ -2,6 +2,12 @@
 
 [Download the latest release](https://squirrelsync.com/#download) | [Download older releases](https://github.com/Digipipi/SquirrelSync/releases)
 
+## Unreleased
+
+- Stacks Fix: A picture shared to a stack from Procreate on the iPad shows as the picture, not a placeholder
+- Shares Feature: The iPad's Share sheet saves into a shared folder shown in Files, synced when a computer with it is available
+- iPad Fix: The viewer no longer misses screen refreshes in runs while a picture streams, which showed as stutter and added a refresh of delay
+
 ## 0.1.168 (2026-12-17) Testing
 
 - iPad Feature: The Shortcut Sidebar gains a lock that stops swipes and reordering (Hold rows then press at once), the Shortcut Wheel is arranged by dragging its slices on the wheel itself, opened from the wheel, the sidebar's gear and the acorn menu, and Next Curve, Switch Touch Mode and the eraser switch show their current state as their label
