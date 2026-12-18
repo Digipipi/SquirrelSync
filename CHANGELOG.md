@@ -2,6 +2,12 @@
 
 [Download the latest release](https://squirrelsync.com/#download) | [Download older releases](https://github.com/Digipipi/SquirrelSync/releases)
 
+## 0.1.172 (2026-12-18) Testing
+
+- iPad Feature: Pin devices to the top of the device list and the share sheet by touching and holding a device
+- iPad Feature: Pinch with three fingers to zoom the canvas or page in the app you're viewing, or set the gesture to something else for each app
+- Remote Fix: A Mac that uses Accessibility Zoom no longer appears enlarged to viewers, or switching between enlarged and normal, unless "Show zoomed image while screen sharing" is on
+
 ## 0.1.171 (2026-12-18) Testing
 
 - iPad Feature: Keyboard and Handwriting buttons at the bottom of the Shortcut Sidebar while a text field is focused, and always in apps that don't report their text fields
