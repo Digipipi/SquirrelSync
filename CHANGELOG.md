@@ -2,6 +2,15 @@
 
 [Download the latest release](https://squirrelsync.com/#download) | [Download older releases](https://github.com/Digipipi/SquirrelSync/releases)
 
+## 0.1.171 (2026-12-18) Testing
+
+- iPad Feature: Keyboard and Handwriting buttons at the bottom of the Shortcut Sidebar while a text field is focused, and always in apps that don't report their text fields
+- iPad Feature: Squirrel Keyboard, an on-screen keyboard for the viewer that stays visible while you use Apple Pencil, with dictation and emoji, and the iPad keyboard as an option
+- iPad Feature: A Handwriting Pad for writing text with Apple Pencil that opens by the text field or where the Pencil was, and an option to write directly in a focused text field
+- iPad Feature: Zoom to Text While Typing: with an on-screen keyboard up, the picture zooms to one set level around the text cursor, keeps it in view as you type, and zooms back when the keyboard closes
+- iPad Fix: The first pictures of a stroke after a pause are no longer dropped or late: the viewer keeps the display at its full rate while the Pencil hovers or draws
+- Remote Fix: A large Mac pointer, such as Pixelmator Pro's color picker, keeps its shape in a viewer instead of being squeezed
+
 ## 0.1.170 (2026-12-18) Testing
 
 - Devices Feature: Invite an iPad plugged into this computer over its cable, with no network needed
