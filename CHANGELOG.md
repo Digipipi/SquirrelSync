@@ -2,6 +2,11 @@
 
 [Download the latest release](https://squirrelsync.com/#download) | [Download older releases](https://github.com/Digipipi/SquirrelSync/releases)
 
+## 0.1.170 (2026-12-18) Testing
+
+- Devices Feature: Invite an iPad plugged into this computer over its cable, with no network needed
+- Devices Feature: Add Device in the toolbar adds an iPad by QR code or over its USB cable, makes an invite code for any device, or connects to a computer by name or address
+
 ## 0.1.169 (2026-12-17) Testing
 
 - Shares Feature: The iPad's Share sheet saves into a shared folder shown in Files, synced when a computer with it is available
