@@ -2,6 +2,10 @@
 
 [Download the latest release](https://squirrelsync.com/#download) | [Download older releases](https://github.com/Digipipi/SquirrelSync/releases)
 
+## 0.1.173 (2026-12-19) Testing
+
+- Remote Fix: Dictated or just copied text no longer pastes the remote computer's old clipboard
+
 ## 0.1.172 (2026-12-18) Testing
 
 - iPad Feature: Pin devices to the top of the device list and the share sheet by touching and holding a device
