@@ -2,6 +2,8 @@
 
 [Download the latest release](https://squirrelsync.com/#download) | [Download older releases](https://github.com/Digipipi/SquirrelSync/releases)
 
+## 0.1.177 (2026-12-20) Testing
+
 ## 0.1.176 (2026-12-20) Testing
 
 ## 0.1.175 (2026-12-20) Testing
