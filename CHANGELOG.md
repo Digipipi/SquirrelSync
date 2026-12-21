@@ -2,6 +2,11 @@
 
 [Download the latest release](https://squirrelsync.com/#download) | [Download older releases](https://github.com/Digipipi/SquirrelSync/releases)
 
+## Unreleased
+
+- Updates Fix: On Linux, a downloaded update installs at the next start after you log out or shut down
+- Remote Fix: Clicking the Dock icon opens the main window or a stream window even when the File Tray is open
+
 ## 0.1.178 (2026-12-21) Testing
 
 ## 0.1.177 (2026-12-20) Testing
