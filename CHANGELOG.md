@@ -2,8 +2,11 @@
 
 [Download the latest release](https://squirrelsync.com/#download) | [Download older releases](https://github.com/Digipipi/SquirrelSync/releases)
 
-## Unreleased
+## 0.1.179 (2026-12-22) Testing
 
+- iPad Feature: Hold the puck to erase with Apple Pencil, move and zoom the view with two fingers, or slide to Undo, Redo, Fit to Screen or the Shortcut Wheel
+- iPad Feature: New shortcut profiles for web browsers, PDF apps, PowerPoint, Keynote, Word, OneNote, Zoom, Microsoft Teams, Miro, Figma and pixel art apps
+- iPad Feature: Google Slides, Miro, Figma and other websites get their own shortcut profile when open in the remote computer's browser
 - Updates Fix: On Linux, a downloaded update installs at the next start after you log out or shut down
 - Remote Fix: Clicking the Dock icon opens the main window or a stream window even when the File Tray is open
 
