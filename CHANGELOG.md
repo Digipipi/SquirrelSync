@@ -2,6 +2,12 @@
 
 [Download the latest release](https://squirrelsync.com/#download) | [Download older releases](https://github.com/Digipipi/SquirrelSync/releases)
 
+## 0.1.180 (2026-12-23) Testing
+
+- iPad Feature: Holding the puck no longer opens a menu; it changes what your other hand does: Apple Pencil erases, fingers move and zoom the view, and taps Right Click, Undo or Redo
+- Remote Fix: The pen's eraser end erases in Krita on a Mac you're viewing, instead of drawing
+- iPad Fix: Viewing a Windows computer over USB stays connected, instead of disconnecting every few minutes and then refusing to reconnect
+
 ## 0.1.179 (2026-12-22) Testing
 
 - iPad Feature: Hold the puck to erase with Apple Pencil, move and zoom the view with two fingers, or slide to Undo, Redo, Fit to Screen or the Shortcut Wheel
