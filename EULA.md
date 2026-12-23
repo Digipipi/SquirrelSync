@@ -1,7 +1,7 @@
 # Squirrel Sync End User License Agreement
 ## Terms of Service
 
-**Last Updated:** November 26, 2026  
+**Last Updated:** December 23, 2026  
 **Licensor / Publisher:** Things Worth Growing LLC  
 **App:** Squirrel Sync
 
@@ -17,11 +17,13 @@ If you use the App on behalf of a company or other organization, you represent t
 
 ## 2. What We Provide
 
-The App is desktop software for macOS and Windows that connects computers you choose into a private network of your own, and lets them sync files, Git repositories and notes, hold a voice chat, and view and control one another's screens.
+The App is desktop software for macOS, Windows, and Linux that connects computers you choose into a private network of your own, and lets them sync files, Git repositories and notes, hold a voice chat, and view and control one another's screens.
 
 The App works directly between your computers, over your local network or a private network service you set up yourself. Things Worth Growing LLC does not operate an account system, relay, or storage service for the App, and your files, notes, voice, and screen do not pass through any server of ours.
 
 The App is provided free of charge. It began as an internal tool, is still under active development, and may contain defects.
+
+This EULA/TOS does not cover Squirrel Sync for iPad. The iPad app is distributed through Apple's App Store and is licensed to you under Apple's Licensed Application End User License Agreement, available at https://www.apple.com/legal/internet-services/itunes/dev/stdeula/.
 
 ## 3. License Grant
 
@@ -84,7 +86,7 @@ For any third-party component distributed with the App, the applicable third-par
 
 ## 8. Privacy and Data Handling
 
-The App has no accounts and sends Things Worth Growing LLC no analytics or usage data.
+The App has no accounts and sends Things Worth Growing LLC no analytics or usage data. Our privacy policy is at https://squirrelsync.com/privacy.
 
 - The App records information for your own use, such as device names, IP addresses, connection times, transfer totals, and network speed. That information is stored on your own computers and shared between the computers on your network.
 - The App contacts GitHub to check for and download updates. GitHub receives the information any such request carries, such as your IP address, under its own privacy policy.
