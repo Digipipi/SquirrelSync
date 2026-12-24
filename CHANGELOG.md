@@ -2,6 +2,10 @@
 
 [Download the latest release](https://squirrelsync.com/#download) | [Download older releases](https://github.com/Digipipi/SquirrelSync/releases)
 
+## 0.1.183 (2026-12-24)
+
+- Remote Fix: Pressing Space in the File Tray on a Mac previews the selected files again, instead of "No items selected"
+
 ## 0.1.182 (2026-12-24)
 
 - Remote Fix: Viewing from an iPad that shares a Mac's internet connection no longer stays at Connecting
