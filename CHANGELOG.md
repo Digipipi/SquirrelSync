@@ -2,6 +2,13 @@
 
 [Download the latest release](https://squirrelsync.com/#download) | [Download older releases](https://github.com/Digipipi/SquirrelSync/releases)
 
+## 0.1.182 (2026-12-24)
+
+- Remote Fix: Viewing from an iPad that shares a Mac's internet connection no longer stays at Connecting
+- Chat Fix: An iPad that shares a Mac's internet connection now hears the others
+- Devices Fix: Speed Test now works in both directions with an iPad that shares a Mac's internet connection
+- Remote Fix: Squirrel Sync on a Mac no longer sometimes quits when you paste or dictate while the clipboard is shared
+
 ## 0.1.181 (2026-12-23)
 
 - Remote Feature: Virtual displays on Linux hosts (GNOME 46 and later, KDE Plasma 6.8 and later)
