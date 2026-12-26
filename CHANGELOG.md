@@ -2,6 +2,17 @@
 
 [Download the latest release](https://squirrelsync.com/#download) | [Download older releases](https://github.com/Digipipi/SquirrelSync/releases)
 
+## 0.1.184 (2026-12-26) Testing
+
+- iPad Feature: Show the Shortcut Wheel and status messages on the computer screen so you can draw without looking at the iPad
+- iPad Feature: Tablet Mode turns the iPad into a drawing tablet with a black screen and no video, saving battery and bandwidth. Apple Pencil, touch, keys, and shortcuts still control the computer
+- iPad Feature: Swipe the locked Shortcut Sidebar to the side to hide it
+- iPad Feature: Leave a shared folder
+- iPad Feature: Tap a link in a stack card to open it
+- iPad Fix: In a browser, the Apple Pencil no longer turns into an eraser by accident, which stopped Vivaldi's New Tab, Downloads and History buttons from working
+- iPad Fix: Tapping a file that was added to a stack card now opens it, instead of an empty view titled "null"
+- iPad Fix: The Files app now lists each shared folder by its own name
+
 ## 0.1.183 (2026-12-24)
 
 - Remote Fix: Pressing Space in the File Tray on a Mac previews the selected files again, instead of "No items selected"
