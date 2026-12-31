@@ -2,6 +2,14 @@
 
 [Download the latest release](https://squirrelsync.com/#download) | [Download older releases](https://github.com/Digipipi/SquirrelSync/releases)
 
+## 0.1.185 (2026-12-31) Testing
+
+- Notes Feature: Unread markers and navigation in stacks
+- Notes Feature: Paste images and files into stacks
+- Notes Feature: Scrollbar markers for new and updated cards in stacks
+- iPad Feature: Progress for items shared to a computer, with a note when you can leave the app and a notification when sending finishes
+- App Fix: Scrollbar handles are visible again
+
 ## 0.1.184 (2026-12-26) Testing
 
 - iPad Feature: Show the Shortcut Wheel and status messages on the computer screen so you can draw without looking at the iPad
