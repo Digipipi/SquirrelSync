@@ -2,24 +2,23 @@
 
 [Download the latest release](https://squirrelsync.com/#download) | [Download older releases](https://github.com/Digipipi/SquirrelSync/releases)
 
-## 0.1.185 (2026-12-31) Testing
-
-- Notes Feature: Unread markers and navigation in stacks
-- Notes Feature: Paste images and files into stacks
-- Notes Feature: Scrollbar markers for new and updated cards in stacks
-- iPad Feature: Progress for items shared to a computer, with a note when you can leave the app and a notification when sending finishes
-- App Fix: Scrollbar handles are visible again
-
-## 0.1.184 (2026-12-26) Testing
+## 0.1.186 (2027-01-01)
 
 - iPad Feature: Show the Shortcut Wheel and status messages on the computer screen so you can draw without looking at the iPad
 - iPad Feature: Tablet Mode turns the iPad into a drawing tablet with a black screen and no video, saving battery and bandwidth. Apple Pencil, touch, keys, and shortcuts still control the computer
 - iPad Feature: Swipe the locked Shortcut Sidebar to the side to hide it
 - iPad Feature: Leave a shared folder
 - iPad Feature: Tap a link in a stack card to open it
+- Notes Feature: Unread markers and navigation in stacks
+- Notes Feature: Paste images and files into stacks
+- Notes Feature: Scrollbar markers for new and updated cards in stacks
+- iPad Feature: Progress for items shared to a computer, with a note when you can leave the app and a notification when sending finishes
+- Notes Feature: Drag files from a stack to the desktop and other apps
+- Notes Feature: Copy images and text files in a stack to the clipboard
 - iPad Fix: In a browser, the Apple Pencil no longer turns into an eraser by accident, which stopped Vivaldi's New Tab, Downloads and History buttons from working
 - iPad Fix: Tapping a file that was added to a stack card now opens it, instead of an empty view titled "null"
 - iPad Fix: The Files app now lists each shared folder by its own name
+- App Fix: Scrollbar handles are visible again
 
 ## 0.1.183 (2026-12-24)
 
